@@ -30,6 +30,8 @@ DMP10H400SEQ.lib
 
 
 ### Input/Output Parts (Kate):
+Fuller_LTSpice.asc
+
 TPS544B2x_TRANS.asy
 
 TPS544B2x_TRANS.lib
