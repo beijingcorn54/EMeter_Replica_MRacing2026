@@ -21,8 +21,16 @@ DMP10H400SEQ.lib
 
 
 Input/Output Parts (Kate):
+TPS544B2x_TRANS.asy --
+TPS544B2x_TRANS.lib --
+currentSensing_CUSTOM.asy --
+CANTransc_CUSTOM.asy --
+LDO_5Vto3x3V_CUSTOM.asy --
+LEDdisplay_CUSTOM.asy --
+SDcard_Reader_CUSTOM.asy --
+STM32_MCU_CUSTOM.asy --
+voltageSensing_CUSTOM --
 
-Power Protection Parts (Bennett):
 
 ## RULES
 1. Always pull the most recent files from the repo before working on your stuff.
